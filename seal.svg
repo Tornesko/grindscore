@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="A coral wax seal with a rising sun pressed into it">
+<defs>
+<linearGradient id="wax" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ff8b66"/><stop offset="1" stop-color="#c42a62"/></linearGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#8f1a50"/><stop offset=".68" stop-color="#ffab78"/></linearGradient>
+<linearGradient id="hill" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#bb3159"/><stop offset="1" stop-color="#8d1f4b"/></linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".5"/><stop offset=".4" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#5c0f35" stop-opacity=".75"/><stop offset=".55" stop-color="#5c0f35" stop-opacity=".1"/><stop offset="1" stop-color="#ffc3a6" stop-opacity=".9"/></linearGradient>
+<radialGradient id="shade"><stop offset=".78" stop-color="#7a1f4a" stop-opacity=".34"/><stop offset="1" stop-color="#7a1f4a" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow"><stop stop-color="#fff0b8" stop-opacity=".9"/><stop offset="1" stop-color="#ffd08a" stop-opacity="0"/></radialGradient>
+<clipPath id="in"><circle cx="512" cy="512" r="264"/></clipPath>
+</defs>
+<ellipse cx="512" cy="566" rx="452" ry="440" fill="url(#shade)"/>
+<g clip-path="url(#in)">
+<circle cx="512" cy="512" r="264" fill="url(#sky)"/>
+<circle cx="512" cy="560" r="250" fill="url(#glow)"/>
+<circle cx="512" cy="552" r="132" fill="#ffe9ac"/>
+<path d="M240 640C330 596 420 590 512 602S700 632 790 604V790H240Z" fill="url(#hill)"/>
+<path d="M240 700C360 652 470 676 560 694S720 700 790 676V790H240Z" fill="#74183f" opacity=".55"/>
+</g>
+<path fill-rule="evenodd" d="M512 99C532 104 552 114 571 122C590 130 607 140 625 146C643 153 661 157 680 163C699 168 720 172 738 181C756 189 774 200 789 214C803 227 815 245 825 262C835 280 841 300 848 318C856 336 862 354 870 372C878 389 888 406 897 424C906 442 918 461 924 481C931 501 937 523 938 544C938 565 934 587 928 607C922 627 910 646 899 664C888 682 874 697 861 714C849 730 837 746 825 762C813 778 803 795 790 811C777 827 763 844 747 857C731 870 713 882 694 889C674 896 653 900 632 901C612 903 590 900 570 898C550 897 531 894 512 893C493 892 474 893 455 893C435 893 414 896 394 894C374 893 352 890 333 883C314 876 296 864 281 851C265 838 253 820 241 804C229 788 220 770 208 754C196 739 184 724 171 709C158 694 142 679 130 662C119 645 107 625 102 606C97 586 97 563 99 543C101 522 110 502 115 482C120 463 127 444 131 425C135 405 135 386 138 365C141 345 142 322 149 303C157 283 168 264 182 249C196 233 215 222 233 211C251 201 271 194 289 184C306 174 322 164 339 153C356 142 372 127 390 117C409 108 429 98 449 95C469 92 492 94 512 99ZM250 512a262 262 0 1 0 524 0a262 262 0 1 0 -524 0Z" fill="url(#wax)"/>
+<path d="M512 110C532 115 551 126 569 133C587 141 604 150 622 157C639 163 657 167 676 172C694 178 714 182 732 190C749 198 767 209 781 222C795 235 807 253 816 269C826 286 831 306 839 323C846 341 852 358 860 376C868 393 877 409 886 427C895 444 906 463 913 482C919 501 925 523 926 543C926 563 923 585 916 604C910 624 899 642 888 660C877 677 864 692 852 708C840 724 828 739 817 755C805 771 794 787 782 803C769 818 756 835 741 847C725 860 707 871 688 878C670 886 649 889 629 890C609 892 588 889 569 888C549 886 531 883 512 882C493 881 475 882 456 882C437 882 417 885 397 883C378 882 357 880 338 873C320 866 302 854 287 842C272 829 261 811 249 796C237 780 228 763 217 748C205 732 193 718 180 703C168 688 152 674 141 658C130 641 119 622 114 603C109 584 109 562 111 542C113 522 121 502 126 483C131 464 138 446 141 427C145 408 145 389 148 369C151 349 153 327 160 309C167 290 177 271 191 256C204 241 224 230 241 220C258 209 278 203 295 193C312 184 327 174 344 163C360 152 376 138 394 128C411 119 431 109 451 106C471 103 492 106 512 110Z" fill="none" stroke="url(#edge)" stroke-width="8"/>
+<circle cx="512" cy="512" r="262" fill="none" stroke="url(#rim)" stroke-width="13"/>
+</svg>
